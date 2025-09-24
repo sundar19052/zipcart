@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/cart.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+
+<body>
+    <!--nav bar-->
+    <nav class="navbar navbar-expand-lg navbar-dark " id="navbar">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">SPICYS</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto ">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#about">About </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#Product">Product</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#contact">Contact</a>
+                    </li>
+                </ul>
+                <button class="btn p-2 my-lg-0 my-2"><a href="/index.html" style="text-decoration: none;">sign in</a></button>
+
+            </div>
+        </div>
+    </nav>
+
+    <section>
+        <div class="cart">
+
+            <h1>cart page</h1>
+            <form action="">
+                <label for="">product Name:
+                    <input type="text" name="" id="">
+                </label><br>
+                <label for="">product price:
+                    <input type="text" name="" id="">
+                </label><br>
+                <label for=""> your address:
+                    <textarea name="" id=""></textarea>
+                </label><br>
+                <label for="">payment Type:
+                    <select name="" id="">
+                        <option value="">select</option>
+                        <option value="">online payment</option>
+                        <option value="">cash on delvery</option>
+                    </select>
+                </label><br>
+                
+                <button class="btn btn-danger" onclick="order()">place order!</button>
+            </form>
+        </div>
+
+    </section>
+
+
+
+
+
+    <footer class="bg-dark text-white p-5 m-4">
+        <h5 class="text-center">@All rights reserved by sundarraj</h5>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+
+<script>
+    function order(){
+        alert("your order placed sucessfully")
+    }
+</script>
+
+</html>

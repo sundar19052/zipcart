@@ -1,0 +1,33 @@
+.cart{
+    height: 400px;
+    width: 500px;
+    background-color: blue;
+    text-align: center;
+    border-radius: 20px;
+    border: 2px solid salmon;
+}
+.cart h1{
+    color: red;
+    margin: 10px;
+    font-family: sans-serif;
+    font-weight: 900;
+    
+}
+.cart form label{
+    padding-top: 20px;
+    align-items: center;
+    justify-content: center;
+    left: 20px;
+    color: red;
+    font-weight: bold;
+
+}
+.cart form input:hover{
+       background-color: gray;
+       
+}
+
+
+ .cart form button{
+    margin-top: 20px;
+}
